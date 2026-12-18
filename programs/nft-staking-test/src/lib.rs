@@ -102,6 +102,7 @@ pub mod nft_staking_test {
     }
 }
 
+
 #[derive(Accounts)]
 pub struct Stake<'info> {
     // Check account seed and init if required
@@ -200,7 +201,7 @@ pub struct Unstake<'info> {
 pub struct UserInfo {
     is_initialized: bool,
     point_balance: u64,
-    active_stake: u16,
+    active_stake: u16
 }
 
 #[account]

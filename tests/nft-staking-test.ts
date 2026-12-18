@@ -59,6 +59,8 @@ describe("nft-staking-test", () => {
       originalUserInfoAccount = undefined
     }
 
+    program.methods.setUsername("").rpc()
+
     const accounts = {
       userNftAccount: userTokenAccount,
       pdaNftAccount: pdaNftAccount,
